@@ -1,0 +1,3 @@
+[submodule "servers/foxmcp"]
+	path = servers/foxmcp
+	url = https://github.com/ThinkerYzu/foxmcp.git
