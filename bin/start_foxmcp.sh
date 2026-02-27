@@ -24,4 +24,4 @@ if [[ -z "$VIRTUAL_ENV" ]]; then
 fi
 
 echo "* starting firefox mcp server on port $MCP_PORT"
-uv run ./server.py --mcp-port $MCP_PORT >${LOG_FILE} 2>&1
+exec uv run ./server.py --mcp-port $MCP_PORT >${LOG_FILE} 2>&1
